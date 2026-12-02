@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.98",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.98/gsmtool-2.0.98.zip",
-  "release_notes": "Fix: cross-site Zelle/Wise mailbox race could credit the wrong customer\n\nThe amount-only fallback pass ignored the deposit's memo entirely, so a deposit\nwhose memo named a specific invoice or username not found on this site (because\nit belonged to a sibling site sharing the same mailbox/account) could still be\ngrabbed by amount alone and credited to an unrelated customer here.\n\nThe fallback now skips any deposit whose memo contains an extractable reference\nat all, even one that doesn't resolve locally -- only genuinely blank memos are\nstill eligible for amount-only matching. A referenced deposit is left unclaimed\nfor the correct site (or a human) to match instead of being guessed at.",
-  "released_at": "2026-11-27",
+  "latest_version": "2.0.99",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.99/gsmtool-2.0.99.zip",
+  "release_notes": "Add Promotions: time-limited service discounts and gateway bonus credits\n\nTwo new promotion types are now available from a new Promotions menu:\n\n- Service Promotions: choose specific IMEI, File, or Server services, set\n  a start/end date, and a percent or flat discount. Optionally limit it to\n  specific customers. The discounted price shows on the service list and\n  order page, and is the actual price charged.\n\n- Credits Promotions: choose specific payment gateways, set a start/end\n  date and a bonus percentage (with an optional minimum purchase amount).\n  Customers automatically receive extra account credit after paying\n  through that gateway, shown to them upfront before they pay.\n\nBoth promotion types show their running/scheduled/ended status and the\ntotal discount or bonus credit given away so far. Two promotions can\nnever overlap on the same service, and everything stops applying\nautomatically once a promotion is disabled or past its end date.",
+  "released_at": "2026-12-02",
   "min_php": "8.1"
 }
