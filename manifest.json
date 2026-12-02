@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.99",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.99/gsmtool-2.0.99.zip",
-  "release_notes": "Add Promotions: time-limited service discounts and gateway bonus credits\n\nTwo new promotion types are now available from a new Promotions menu:\n\n- Service Promotions: choose specific IMEI, File, or Server services, set\n  a start/end date, and a percent or flat discount. Optionally limit it to\n  specific customers. The discounted price shows on the service list and\n  order page, and is the actual price charged.\n\n- Credits Promotions: choose specific payment gateways, set a start/end\n  date and a bonus percentage (with an optional minimum purchase amount).\n  Customers automatically receive extra account credit after paying\n  through that gateway, shown to them upfront before they pay.\n\nBoth promotion types show their running/scheduled/ended status and the\ntotal discount or bonus credit given away so far. Two promotions can\nnever overlap on the same service, and everything stops applying\nautomatically once a promotion is disabled or past its end date.",
+  "latest_version": "2.0.100",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.100/gsmtool-2.0.100.zip",
+  "release_notes": "Fix Promotions: gateway bonus badge wasn't showing when a minimum purchase was set\n\nA Credits Promotion with a minimum purchase amount (e.g. \"5% bonus on\npurchases of $50+\") wasn't showing its bonus badge on the Add Credits\npage at all, even though the promotion itself worked correctly once a\nqualifying purchase was made. The badge now appears correctly and also\ntells customers the minimum purchase needed to qualify.\n\nAlso:\n- The Credits Promotion gateway list no longer shows disabled payment\n  gateways.\n- Widened the service picker and narrowed the category picker on the\n  Service Promotion form for better balance, and added a search box to\n  the service picker (matching the existing user picker search).",
   "released_at": "2026-12-02",
   "min_php": "8.1"
 }
