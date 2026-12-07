@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.100",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.100/gsmtool-2.0.100.zip",
-  "release_notes": "Fix Promotions: gateway bonus badge wasn't showing when a minimum purchase was set\n\nA Credits Promotion with a minimum purchase amount (e.g. \"5% bonus on\npurchases of $50+\") wasn't showing its bonus badge on the Add Credits\npage at all, even though the promotion itself worked correctly once a\nqualifying purchase was made. The badge now appears correctly and also\ntells customers the minimum purchase needed to qualify.\n\nAlso:\n- The Credits Promotion gateway list no longer shows disabled payment\n  gateways.\n- Widened the service picker and narrowed the category picker on the\n  Service Promotion form for better balance, and added a search box to\n  the service picker (matching the existing user picker search).",
-  "released_at": "2026-12-02",
+  "latest_version": "2.0.101",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.101/gsmtool-2.0.101.zip",
+  "release_notes": "Fix order-history logging crash and silent Zelle/Wise reconcile failures\n\nA package title containing an apostrophe (e.g. \"We can't locate it...\")\nbroke the credit-history INSERT in the IMEI and File order flows -- the\norder still went through and the customer's balance was still correctly\ndeducted, but no history row was written, so the charge had no visible\nrecord on their account. Both flows now escape the title the same way\nthe Server order flow and the API order flows already did.\n\nSeparately, zelle_reconcile.php and wise_reconcile.php could lose their\nMySQL connection during the slow mailbox/API lookup step on shared\nhosting, silently failing every query for the rest of that pass while\nstill reporting a clean-looking summary. Both now reconnect right after\nthat step instead of reusing a connection that may have gone stale.",
+  "released_at": "2026-12-07",
   "min_php": "8.1"
 }
