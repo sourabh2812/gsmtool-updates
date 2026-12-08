@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.101",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.101/gsmtool-2.0.101.zip",
-  "release_notes": "Bugfix release.\n\nOrder history wasn't recording some purchases\nIf a service's name contained an apostrophe (e.g. \"We can't locate it in AT&T database\"), ordering it still worked and the customer's balance was still charged correctly -- but no entry showed up in their Credit History, making it look like the charge came from nowhere. This affected IMEI and File orders. Fixed; the entry now records correctly for every service name.\n\nZelle / Wise auto-crediting could silently stop partway through\nOn some hosting setups, the automatic Zelle and Wise payment matching could lose its database connection partway through a run (after checking the mailbox/bank statement) and quietly stop crediting deposits for the rest of that run, with no visible error -- the next run would usually catch up, but a deposit could sit pending longer than expected or need manual approval. Fixed so each run reconnects reliably and completes properly every time.",
-  "released_at": "2026-12-07",
+  "latest_version": "2.0.102",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.102/gsmtool-2.0.102.zip",
+  "release_notes": "Fix Replied At not updating when an order is manually completed\n\ncode.php, codeslbf.php, logrequest.php, updateorderstatus.php,\nupdatefileorderstatus.php and updateserverorderstatus.php only stamped\nReplyDtTm if it was still empty, so an order that already had any prior\nvalue there (e.g. from an earlier auto-processing attempt) kept that\nstale timestamp forever, no matter how many times an admin later marked\nit completed/cancelled by hand. Every other place in the app that sets\nthis field (all the supplier-integration cron jobs, the retail order\npages, the activations API) already stamps it unconditionally -- these\nsix were the only outliers. Now consistent: Replied At always reflects\nthe most recent status change.",
+  "released_at": "2026-12-08",
   "min_php": "8.1"
 }
