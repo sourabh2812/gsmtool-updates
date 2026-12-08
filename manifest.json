@@ -1,7 +1,7 @@
 {
   "latest_version": "2.0.102",
   "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.102/gsmtool-2.0.102.zip",
-  "release_notes": "Fix Replied At not updating when an order is manually completed\n\ncode.php, codeslbf.php, logrequest.php, updateorderstatus.php,\nupdatefileorderstatus.php and updateserverorderstatus.php only stamped\nReplyDtTm if it was still empty, so an order that already had any prior\nvalue there (e.g. from an earlier auto-processing attempt) kept that\nstale timestamp forever, no matter how many times an admin later marked\nit completed/cancelled by hand. Every other place in the app that sets\nthis field (all the supplier-integration cron jobs, the retail order\npages, the activations API) already stamps it unconditionally -- these\nsix were the only outliers. Now consistent: Replied At always reflects\nthe most recent status change.",
+  "release_notes": "Bugfix release.\n\n\"Replied At\" date wasn't updating when an order was manually completed or cancelled\nIf an order already had a Replied At date for any reason, later marking it Completed or Cancelled from the admin panel no longer updated that date -- it kept showing the old one instead of the date you actually took action. This affected the IMEI, File, and Server order pages, and the quick-status-change actions on each. Fixed; Replied At now always reflects the most recent action.",
   "released_at": "2026-12-08",
   "min_php": "8.1"
 }
