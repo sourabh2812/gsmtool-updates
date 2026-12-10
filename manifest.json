@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.104",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.104/gsmtool-2.0.104.zip",
-  "release_notes": "Bugfix release.\n\n**Some supplier API services were never showing up to add to your catalog**\nCertain suppliers don't label each of their services with a type (IMEI/File/Server) the same way others do, and the sync process was silently skipping any service it couldn't label -- so new services from that supplier would never appear for review, even though everything else about the connection was working fine. Fixed so those services are now picked up correctly (as IMEI services, which is what this affected). Checked against every other connected supplier first to make sure this doesn't change anything for services that were already syncing correctly.",
+  "latest_version": "2.0.105",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.105/gsmtool-2.0.105.zip",
+  "release_notes": "Release: edit-service shortcut, per-category price-notification opt-out, dropdown promo flag",
   "released_at": "2026-12-10",
   "min_php": "8.1"
 }
