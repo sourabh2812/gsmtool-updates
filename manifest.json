@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.103",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.103/gsmtool-2.0.103.zip",
-  "release_notes": "Bugfix release (follow-up to 2.0.102).\n\n\"Replied At\" could get overwritten just from editing an order's notes\nThe previous fix made Replied At update on every save of an order's details page, which went too far: just opening an already-completed order to add a comment or tweak a note -- without actually changing its status -- would also overwrite its Replied At date. Fixed so the date only updates when the status is actually being changed (or there wasn't one yet); everyday edits no longer touch it. This affects the IMEI, File, and Server order detail pages.\n\nAlso fixed a separate issue where File orders could end up with a blank Replied At/refund date instead of the real one.",
-  "released_at": "2026-12-08",
+  "latest_version": "2.0.104",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.104/gsmtool-2.0.104.zip",
+  "release_notes": "fix: recover supplier services missing SERVICETYPE in API sync\n\nSome suppliers (e.g. GsmBaba) omit the SERVICETYPE field entirely on\ntheir imeiservicelist response, causing every one of their services to\nbe silently dropped during auto-discovery/price sync. Default a\nmissing/blank type to IMEI, since that is what this action is scoped\nto. Verified against all other live DhruFusion-protocol suppliers that\nnone of them omit this field, so existing behavior is unchanged.",
+  "released_at": "2026-12-10",
   "min_php": "8.1"
 }
