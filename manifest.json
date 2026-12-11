@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.106",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.106/gsmtool-2.0.106.zip",
-  "release_notes": "Bugfix release.\n\n- Edit-service shortcut now also on File and Server order pages, not just IMEI.\n- Orders could get stuck and never retried if a supplier said \"still processing\" -- fixed.\n- Daily admin/client stats could silently fail to save on some servers -- fixed.\n- Customer panel header now shows the customer's user group / plan name.",
+  "latest_version": "2.0.107",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.107/gsmtool-2.0.107.zip",
+  "release_notes": "Release: faster order pages and service catalog",
   "released_at": "2026-12-11",
   "min_php": "8.1"
 }
