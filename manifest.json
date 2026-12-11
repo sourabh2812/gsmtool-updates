@@ -1,7 +1,7 @@
 {
   "latest_version": "2.0.107",
   "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.107/gsmtool-2.0.107.zip",
-  "release_notes": "Release: faster order pages and service catalog",
+  "release_notes": "Performance release.\n\n- Order pages and the service catalog now load noticeably faster. A backend lookup that was running once per item on the page is now done once per page.",
   "released_at": "2026-12-11",
   "min_php": "8.1"
 }
