@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.105",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.105/gsmtool-2.0.105.zip",
-  "release_notes": "Feature release.\n\n**Jump straight from an order to its service**\nOrder detail pages (IMEI) now have a small edit icon next to the service name -- click it to go straight to that service's settings instead of hunting for it in the services list.\n\n**Turn off price-change notifications for specific service groups**\nSome supplier groups change price several times a day, which can flood the \"API Price Update\" email, the Telegram feed, and the customer popup with noise. You can now turn notifications off per category (Price Change Notifications toggle on the category edit page) -- prices still update automatically as before, they just won't generate alerts for that category. On by default, so nothing changes unless you turn it off.\n\n**Promo flag now shows in the simple dropdown order style too**\nIf a customer's order page is set to the Simple (Dropdown) style, promoted services now show a clear \"PROMO\" flag in the list, matching what already showed on the Advanced (Boxes) style. Previously the dropdown gave no indication a service was on promotion.",
-  "released_at": "2026-12-10",
+  "latest_version": "2.0.106",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.106/gsmtool-2.0.106.zip",
+  "release_notes": "Release: order-page polish, cron reliability fixes, user group badge",
+  "released_at": "2026-12-11",
   "min_php": "8.1"
 }
