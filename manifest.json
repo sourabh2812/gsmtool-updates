@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.108",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.108/gsmtool-2.0.108.zip",
-  "release_notes": "Bug fix: Zelle payments could be matched to the wrong invoice if the payment note mentioned the wrong invoice number. The system now double-checks that the amount paid actually matches that invoice before crediting it, instead of trusting the invoice number alone.",
+  "latest_version": "2.0.109",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.109/gsmtool-2.0.109.zip",
+  "release_notes": "Extend custom-field-attachment sync to File services and more API variants\n\ngf_dhru_auto_attach_fields() previously only understood IMEI (cat 0)\nand Server (cat 2) services, and the stale-field detach added for the\nIMEI reassignment bug only fired for cat 0 even though Server has the\nidentical ambiguity gap. Generalized the function to also cover File\nservices (cat 1, sharing tbl_gf_packages/IMEIFieldType with IMEI) and\nextended the zero-requirements detach to Server too.\n\nWired up the previously-missing 'Sync Custom Field Attachments' toggle\nfor File services (gated to apiType 2, the only type whose sync\npopulates File's required-fields data), and widened IMEI/Server's\nexisting toggle gating from apiType {2,9} to {1,2,7,9} to match what\ntheir sync scripts actually populate -- apiType 1/7 were arbitrarily\nexcluded despite identical underlying data.\n\nVerified against 11 scenarios on a local test DB (reassignment detach,\nnever-synced ambiguity preserved, manual-field preservation, required-\nfield attach/detach, primary-field swap, quantity handling, idempotency)\nacross all three service types with zero regressions.",
   "released_at": "2026-12-13",
   "min_php": "8.1"
 }
