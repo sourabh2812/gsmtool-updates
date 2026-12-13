@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.109",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.109/gsmtool-2.0.109.zip",
-  "release_notes": "Bug fix: syncing a service's custom fields from the supplier could leave behind a leftover field from a service's previous supplier, instead of replacing it with what the current supplier actually needs. This is now fixed, and the same field-sync tool is now also available for File services (previously only IMEI and Server services had it).",
+  "latest_version": "2.0.110",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.110/gsmtool-2.0.110.zip",
+  "release_notes": "Fix blank highlight box in notification emails when the message has its own <p>\n\nsendGeneralEmail() wrapped the highlighted message in a <p>...</p>, but\nseveral callers' content is itself already <p>-wrapped (reset\npassword/pin emails, and any admin-typed 'Send Custom Email', whose\nrich-text editor outputs <p> per paragraph). A <p> cannot legally\ncontain another <p> -- browsers auto-close the outer one the instant\nthey see the inner one, leaving the highlight box empty and the real\nmessage rendering as plain, unstyled text right after it. Changed the\nwrapper to a <div>, which has no such restriction, for both the green\nmessage box and the blue sub-message box. Also closed the same gap in\ninvoiceEmail()'s unused-today custom-message branch for consistency.",
   "released_at": "2026-12-13",
   "min_php": "8.1"
 }
