@@ -1,7 +1,7 @@
 {
   "latest_version": "2.0.110",
   "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.110/gsmtool-2.0.110.zip",
-  "release_notes": "Fix blank highlight box in notification emails when the message has its own <p>\n\nsendGeneralEmail() wrapped the highlighted message in a <p>...</p>, but\nseveral callers' content is itself already <p>-wrapped (reset\npassword/pin emails, and any admin-typed 'Send Custom Email', whose\nrich-text editor outputs <p> per paragraph). A <p> cannot legally\ncontain another <p> -- browsers auto-close the outer one the instant\nthey see the inner one, leaving the highlight box empty and the real\nmessage rendering as plain, unstyled text right after it. Changed the\nwrapper to a <div>, which has no such restriction, for both the green\nmessage box and the blue sub-message box. Also closed the same gap in\ninvoiceEmail()'s unused-today custom-message branch for consistency.",
+  "release_notes": "Bug fixes:\n- Zelle and Wise payments with a blank or placeholder-looking payment note could fail to match an open invoice even when there was only one possible match. These now match correctly.\n- Some notification emails (password/pin reset, and custom emails sent from the admin panel) showed an empty green highlight box with the actual message appearing as plain text underneath. The message now displays correctly inside the box.",
   "released_at": "2026-12-13",
   "min_php": "8.1"
 }
