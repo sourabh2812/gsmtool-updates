@@ -1,7 +1,7 @@
 {
   "latest_version": "2.0.108",
   "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.108/gsmtool-2.0.108.zip",
-  "release_notes": "Fix Zelle reconciliation crediting wrong invoice when memo cites wrong invoice number\n\nReference-match pass credited whatever invoice number appeared in the\nZelle memo without checking the deposit amount matched it. A sender\nciting an adjacent invoice number by mistake got the wrong invoice\nsilently marked paid for the wrong amount. Now falls back to an\nunambiguous same-user amount match, or skips for manual review.",
+  "release_notes": "Bug fix: Zelle payments could be matched to the wrong invoice if the payment note mentioned the wrong invoice number. The system now double-checks that the amount paid actually matches that invoice before crediting it, instead of trusting the invoice number alone.",
   "released_at": "2026-12-13",
   "min_php": "8.1"
 }
