@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.111",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.111/gsmtool-2.0.111.zip",
-  "release_notes": "Bug fixes:\n- The client dashboard could feel slow to load due to a missing database index; this is now fixed.\n- On some pages, the footer copyright text could briefly appear overlapping the page content on first load instead of staying at the bottom. It now corrects itself automatically.",
+  "latest_version": "2.0.112",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.112/gsmtool-2.0.112.zip",
+  "release_notes": "Keep the footer-reflow observer running for the whole page, not just 8s\n\nThe observer added for the first-load footer-overlap bug only watched\nfor 8 seconds, on the assumption that only initial page settling could\nleave .footer's position stale. Confirmed on buycredits.php that normal\nin-page interactions well after load -- switching payment methods,\nwhich replaces the payment-details panel via .html() -- trigger the\nexact same stale-position symptom (more visible in Firefox than\nChrome, which reflows more readily here on its own). Removed the\nauto-disconnect so the observer keeps correcting the footer's position\nfor as long as the page is open.",
   "released_at": "2026-12-15",
   "min_php": "8.1"
 }
