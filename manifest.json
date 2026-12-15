@@ -1,7 +1,7 @@
 {
   "latest_version": "2.0.112",
   "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.112/gsmtool-2.0.112.zip",
-  "release_notes": "Keep the footer-reflow observer running for the whole page, not just 8s\n\nThe observer added for the first-load footer-overlap bug only watched\nfor 8 seconds, on the assumption that only initial page settling could\nleave .footer's position stale. Confirmed on buycredits.php that normal\nin-page interactions well after load -- switching payment methods,\nwhich replaces the payment-details panel via .html() -- trigger the\nexact same stale-position symptom (more visible in Firefox than\nChrome, which reflows more readily here on its own). Removed the\nauto-disconnect so the observer keeps correcting the footer's position\nfor as long as the page is open.",
+  "release_notes": "Bug fix: the footer-overlap display issue fixed in the previous release could still appear on some pages, most noticeably when switching between payment methods on the Add Credits page. This now resolves the remaining cases automatically as well.",
   "released_at": "2026-12-15",
   "min_php": "8.1"
 }
