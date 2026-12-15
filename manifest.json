@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.110",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.110/gsmtool-2.0.110.zip",
-  "release_notes": "Bug fixes:\n- Zelle and Wise payments with a blank or placeholder-looking payment note could fail to match an open invoice even when there was only one possible match. These now match correctly.\n- Some notification emails (password/pin reset, and custom emails sent from the admin panel) showed an empty green highlight box with the actual message appearing as plain text underneath. The message now displays correctly inside the box.",
-  "released_at": "2026-12-13",
+  "latest_version": "2.0.111",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.111/gsmtool-2.0.111.zip",
+  "release_notes": "Fix footer rendering mid-page on first load until a resize/zoom\n\n.footer uses position:absolute;bottom:0, which depends on its containing\nblock's height being settled. A third-party widget (e.g. the live-chat\nbubble) injects its own markup asynchronously, sometimes well after\ninitial page load -- that late DOM change can leave the footer rendered\nin a stale position, overlapping real content, until the browser's next\nreflow. A manual window resize or zoom reliably 'fixes' it because\neither forces that reflow; reloading returns to the same race.\n\nAdded a short-lived MutationObserver (active only for the first 8s of\na page's life) that forces a reflow of the footer whenever late DOM\nchanges are detected, so the browser never needs a user-triggered\nresize to settle into the correct position. Also cache-busted app.js's\nown script tag (filemtime-based, matching the pattern already used for\nthe theme's CSS) so this fix reaches returning visitors immediately\nrather than waiting out their browser cache.",
+  "released_at": "2026-12-15",
   "min_php": "8.1"
 }
