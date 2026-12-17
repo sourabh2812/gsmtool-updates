@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.112",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.112/gsmtool-2.0.112.zip",
-  "release_notes": "Bug fix: the footer-overlap display issue fixed in the previous release could still appear on some pages, most noticeably when switching between payment methods on the Add Credits page. This now resolves the remaining cases automatically as well.",
-  "released_at": "2026-12-15",
+  "latest_version": "2.0.113",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.113/gsmtool-2.0.113.zip",
+  "release_notes": "Fix Dhru Fusion migration tool: dropped order fields and a false warning\n\n- Service input fields that appear on both phone-unlock and server-unlock\n  services (e.g. Serial Number, IMEI, UDID) could fail to save properly\n  after migrating from Dhru Fusion \u2014 fixed.\n- Preview (dry-run) mode no longer stops partway through; it now runs the\n  full check end to end.\n- Removed a harmless but confusing \"problem\" notice that could show up\n  after a clean migration.",
+  "released_at": "2026-12-17",
   "min_php": "8.1"
 }
