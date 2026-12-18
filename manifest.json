@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.114",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.114/gsmtool-2.0.114.zip",
-  "release_notes": "Fix Database Migrator not running at all on regular installs\n\nThe migration tool (admincp > Database Migrator) would stop immediately\nwith an error on a normal licensed install, before doing anything \u2014\nit only ever worked on unencrypted development copies. It now runs\nend to end on every install, same as it already did in development.",
-  "released_at": "2026-12-17",
+  "latest_version": "2.0.115",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.115/gsmtool-2.0.115.zip",
+  "release_notes": "Bugfix update\n\n- Fixed client group settings sometimes showing the wrong toggle under the wrong column\n- Made the service feature icons on order pages look cleaner and easier to read\n- Fixed the \"Verify Order\" status on the orders page overlapping its column on some orders\n- Fixed the Verify Order popup looking cramped and using wording specific to one service type\n- Fixed a PHP compatibility warning that could appear on some server setups\n- Fixed an issue that could incorrectly block some unencrypted installs on startup",
+  "released_at": "2026-12-18",
   "min_php": "8.1"
 }
