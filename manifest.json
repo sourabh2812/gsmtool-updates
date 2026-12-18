@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.115",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.115/gsmtool-2.0.115.zip",
-  "release_notes": "Bugfix update\n\n- Fixed client group settings sometimes showing the wrong toggle under the wrong column\n- Made the service feature icons on order pages look cleaner and easier to read\n- Fixed the \"Verify Order\" status on the orders page overlapping its column on some orders\n- Fixed the Verify Order popup looking cramped and using wording specific to one service type\n- Fixed a PHP compatibility warning that could appear on some server setups\n- Fixed an issue that could incorrectly block some unencrypted installs on startup",
+  "latest_version": "2.0.116",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.116/gsmtool-2.0.116.zip",
+  "release_notes": "Passkey sign-in has arrived: customers and admins can now log in with their fingerprint, face, or device PIN instead of typing a password, using the same secure passkey technology already built into modern phones, laptops, and browsers.\n\nThe Account Security page has been refreshed to bring two-factor authentication and passkeys together in one place, with a simple explanation of how each one works.\n\nDashboard security reminders are smarter too: instead of two separate prompts, you'll now see one simple \"secure your account\" reminder, and it remembers once you've dismissed it.",
   "released_at": "2026-12-18",
-  "min_php": "8.1"
+  "min_php": "8.2"
 }
