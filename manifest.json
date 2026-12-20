@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.116",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.116/gsmtool-2.0.116.zip",
-  "release_notes": "Passkey sign-in has arrived: customers and admins can now log in with their fingerprint, face, or device PIN instead of typing a password, using the same secure passkey technology already built into modern phones, laptops, and browsers.\n\nThe Account Security page has been refreshed to bring two-factor authentication and passkeys together in one place, with a simple explanation of how each one works.\n\nDashboard security reminders are smarter too: instead of two separate prompts, you'll now see one simple \"secure your account\" reminder, and it remembers once you've dismissed it.",
-  "released_at": "2026-12-18",
+  "latest_version": "2.0.117",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.117/gsmtool-2.0.117.zip",
+  "release_notes": "Bugfix release\n\n- Fixed: customers on a special pricing group could be charged the default price instead of their group price until the next scheduled sync.\n- Fixed: a disabled account showed a confusing \"incorrect password\" message instead of telling the customer to contact support.\n- Fixed: editing a service from a filtered services list and clicking Back To List now returns to the same filters and page, instead of resetting them.\n- Fixed: a mislabeled column header on the Services and Products lists.\n- Added: column sorting and a registration date column on the Clients list.\n- Fixed: outgoing email could hang when the mail server used port 465.",
+  "released_at": "2026-12-20",
   "min_php": "8.2"
 }
