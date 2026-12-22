@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.118",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.118/gsmtool-2.0.118.zip",
-  "release_notes": "Bugfix release\n\n- Fixed: the \"Time to Cancel Orders\" and \"Time to Verify Orders\" settings on the Services page showed the same, confusing help text under both fields.\n- Added: control over which payment methods are available to a specific pricing group, alongside the existing per-customer control.\n- Fixed: orders placed through one of our connected unlocking suppliers could fail to come back with a result under certain supplier account setups.\n- Fixed: a reseller API action for file-unlock services could fail instead of returning results.\n- Fixed: two reseller API lookup actions could return garbled output.",
-  "released_at": "2026-12-21",
+  "latest_version": "2.0.119",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.119/gsmtool-2.0.119.zip",
+  "release_notes": "Bugfix release\n\n- Fixed: certain tool/credit orders placed through one of our connected unlocking suppliers could get stuck \"in progress\" forever, with no way to get their final result.\n- Fixed: a rare mix-up where checking several orders from different suppliers back-to-back could cause one order to be marked with a different, unrelated order's result instead of its own.",
+  "released_at": "2026-12-22",
   "min_php": "8.2"
 }
