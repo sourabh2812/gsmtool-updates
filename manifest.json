@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.119",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.119/gsmtool-2.0.119.zip",
-  "release_notes": "Bugfix release\n\n- Fixed: certain tool/credit orders placed through one of our connected unlocking suppliers could get stuck \"in progress\" forever, with no way to get their final result.\n- Fixed: a rare mix-up where checking several orders from different suppliers back-to-back could cause one order to be marked with a different, unrelated order's result instead of its own.",
-  "released_at": "2026-12-22",
+  "latest_version": "2.0.120",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.120/gsmtool-2.0.120.zip",
+  "release_notes": "Bugfix release\n\n- Fixed: the price shown for a service didn't update automatically when the order quantity was changed, even though the final amount charged was always correct.\n- Fixed: the \"Get Cost Price From API\" option was missing for services connected through certain newer suppliers, so their prices could never be refreshed automatically.\n- Fixed: adjusting the price margin for one supplier's services could unintentionally change prices for other suppliers' services too.\n- Fixed: passkey sign-in could fail to recognize an already-saved passkey depending on whether \"www.\" was used in the address, even on the same device and browser.\n- Added: the \"Group by Category\" option for the IMEI / File / Server order pages now actually works for accounts using the Simple (Dropdown) order style \u2014 previously it could be turned on but had no visible effect.",
+  "released_at": "2026-12-23",
   "min_php": "8.2"
 }
