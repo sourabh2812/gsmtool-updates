@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T15:47:06Z",
-  "sig": "wnNHMu+nCVifpwjrgJFTE26csqhva+34jq+aE+Xi0EdWU7Zcze7EJgB4yjKZmtJsdQwAatYin8vn0spVwDw0iHiRMHdhpKabMBC52a2WUivvluC2i6jT2OnzGXULhZsFwPC0H4nASX5PXFoegQIO23oja7fPm7GEEHp2R55lD1G6MP561I9geqKDvgcX0vQZ/tglroZ3udZmx9Ef+5W+cuvTxQ7CaAVBLQePVu1SX1riKS+00WDDI8hmiJ/2RdC6TBzXC7xfChIux6QIQ5WI73759lUmDHaI9Z2fBuPQMETl9OCRoiJ4QSnS+NI2OxXOd7i0gEKTe08GrrzEVouDig==",
+  "generated_at": "2026-12-23T14:18:49Z",
+  "sig": "JAkq4q3xnPMRuD6U3/ifQx0RXCWnslleMpEi6FnoQGC4jI/8fD8E+0fzhYFQxCKOW+8Mtmdm/LK9n/f82Q6UxmYj4JSD4URqsogvFidgJegmMPdPEj0tQquCpHuOB3tKBwWq73W9dH+WqCSyLKIiVwcQWHkzgi5l7DA/ugErypGeZRIja7gMskWZefX+xrKfussgRxwlFrTLPbfHWTjLumjVD8HGAKrAxMlqhxv0JrWxhMzWvSGKXc73k+5aqHwc2u7Mkcs4jswVCdFdkn8d73+joqaZ4b92+6Dh/pDcvwVur0TTTqWLQI4AW83VhaRPkfBa1LkPRot5Y5DsOGjw3A==",
   "statuses": {
     "bestpriceunlock.com": {
       "status": "active",
@@ -21,6 +21,10 @@
     "new.gsmunlockers.com": {
       "status": "active",
       "support_end": "2027-12-16"
+    },
+    "www.gsmunlockers.com": {
+      "status": "active",
+      "support_end": "2027-12-23"
     }
   }
 }
