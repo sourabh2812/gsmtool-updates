@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.121",
-  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.121/gsmtool-2.0.121.zip",
-  "release_notes": "Remove stale gsmunlockers.com license entries after www migration\n\nCustomer migrated to www.gsmunlockers.com; the old new.gsmunlockers.com\n(staging) and gsmunlockers.com (pre-www) records are no longer in use.",
-  "released_at": "2026-12-23",
+  "latest_version": "2.0.122",
+  "download_url": "https://github.com/sourabh2812/gsmtool-updates/releases/download/v2.0.122/gsmtool-2.0.122.zip",
+  "release_notes": "Bugfix release\n\n- Added: a \"Manually verify before sending to API\" option (and a matching \"hold rejections for review\" option) is now available for File and Server services too, not just IMEI.\n- Added: when multiple in-progress orders are selected on an order list, they can now be connected to a different API all at once, instead of one at a time.\n- Fixed: reconnecting an order to a different API didn't update its recorded profit margin, so a completed order could show the wrong profit (or miss a loss) afterward.\n- Fixed: a negative profit margin on an order wasn't visually flagged, making it easy to miss.\n- Fixed: the \"Pending/Accepted Orders\" dashboard counted some orders by the date they were placed instead of the date they were completed or rejected, giving misleading daily/monthly totals.\n- Fixed: selecting \"Select All\" on an order list could select orders that weren't actually eligible for the action being performed.",
+  "released_at": "2026-12-24",
   "min_php": "8.2"
 }
